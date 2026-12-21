@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "kill_app": false,
+  "kill_msg": "App Maintenance Mode. Join Telegram for new update!",
+  "title": "Fahim Max",
+  "subtitle": "Premium Modder",
+  "logo_letter": "F",
+  "logo_url": "",
+  "box_white": "Welcome to ",
+  "box_orange": "VIP Mod!",
+  "box_sub": "All premium features are unlocked and ready to enjoy.",
+  "btn_join": "Join Channel",
+  "telegram_url": "https://t.me/+LxdmubRTW8syY2Fl",
+  "slide_1": "SLIDE TO CONTINUE",
+  "slide_2": "SLIDE AGAIN TO ENTER",
+  "cooldown_hours": 24
+}
