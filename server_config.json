@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "kill_app": false,
+  "title": "IBRAHIM VIP",
+  "subtitle": "3D Dark Neumorphic Edition",
+  "message": "Official VIP Mod by Ibrahim. Join Telegram to unlock full access & updates.",
+  "kill_message": "This version is expired! Join Telegram to get the latest update.",
+  "owner": "Ibrahim",
+  "telegram_url": "https://t.me/ibarhimkhan",
+  "btn_step1": "SLIDE TO JOIN TELEGRAM",
+  "btn_step2": "SLIDE TO CONTINUE",
+  "accent_color": "#FF6B00",
+  "apps": {
+    "com.aimai.engine": {
+      "enabled": true,
+      "kill_app": false,
+      "title": "IBRAHIM VIP",
+      "subtitle": "AimAi 2.1.0 • VIP Mod"
+    },
+    "com.moviebox": {
+      "enabled": true,
+      "kill_app": false,
+      "title": "IBRAHIM VIP",
+      "subtitle": "MovieBox • VIP Mod"
+    }
+  }
+}
